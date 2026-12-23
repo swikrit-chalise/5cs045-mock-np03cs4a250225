@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; max-width: 800px; margin: 20px auto; padding: 0 10px; }
+input, select, button { padding: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+.filter { display: flex; gap: 10px; margin: 15px 0; }
+.record { display: grid; grid-template-columns: 120px 1fr; gap: 10px; margin-bottom: 15px; }
+.record button { grid-column: 2; }
+.pages { display: flex; gap: 8px; margin-top: 15px; }
+.pages .active { font-weight: bold; color: black; }
